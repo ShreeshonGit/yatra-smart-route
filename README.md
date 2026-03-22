@@ -1,73 +1,86 @@
-# Welcome to your Lovable project
+# 🚍 Saral Yatra – Smart Route
 
-## Project info
+## 📌 Overview  
+Saral Yatra is a real-time public transport tracking system for tier-2 cities. It provides live bus tracking, seat availability, and automated alerts.
 
-**URL**: https://lovable.dev/projects/a2cc1e30-0b51-4a71-ac65-25eae405f9b5
+---
 
-## How can I edit this code?
+## 🚀 Features  
 
-There are several ways of editing your application.
+### Driver Portal  
+- Face recognition login  
+- Automatic trip start/stop (geofencing)  
+- Live location sharing  
 
-**Use Lovable**
+### Conductor Portal  
+- Seat availability tracking  
+- Manual override option  
+- Real-time updates  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a2cc1e30-0b51-4a71-ac65-25eae405f9b5) and start prompting.
+### Passenger Portal  
+- Live bus tracking  
+- ETA prediction  
+- Seat availability display  
+- Alerts for arrival and full buses  
 
-Changes made via Lovable will be committed automatically to this repo.
+### Government Portal  
+- Driver login logs  
+- Bus monitoring dashboard  
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🤖 Automation  
+- Face-based login  
+- Geofencing-based tracking  
+- Auto seat detection  
+- Automated passenger alerts  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🛠️ Tech Stack  
+- React.js, Tailwind CSS  
+- FastAPI (Python)  
+- MySQL, Redis  
+- OpenCV  
+- IoT Sensors  
+- Maps API  
+- SMS API  
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## ⚙️ Installation & Setup  
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+### 1. Clone Repository
+```bash
+git clone https://github.com/ShreeshonGit/yatra-smart-route.git
+cd yatra-smart-route
 ```
 
-**Edit a file directly in GitHub**
+### 2. Backend Setup (FastAPI)
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### 3. Frontend Setup (React)
+```bash
+cd frontend
+npm install
+npm start
+```
 
-**Use GitHub Codespaces**
+### 4. Database Setup
+- Configure MySQL database  
+- Update connection details in backend config  
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## ▶️ Run Project  
+- Backend: http://localhost:8000  
+- Frontend: http://localhost:3000  
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/a2cc1e30-0b51-4a71-ac65-25eae405f9b5) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## 👨‍💻 Team  
+INNOVATRIX – SIH Project  
