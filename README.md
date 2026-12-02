@@ -1,86 +1,85 @@
-# 🚍 Saral Yatra – Smart Route
+<div align="center">
 
-## 📌 Overview  
-Saral Yatra is a real-time public transport tracking system for tier-2 cities. It provides live bus tracking, seat availability, and automated alerts.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e65100,50:ff9800,100:e65100&height=220&section=header&text=Saral%20Yatra&fontSize=80&fontColor=FFFFFF&fontAlignY=38&desc=Bus%20Booking%20Made%20Simple&descAlignY=60&descColor=ffffff&descSize=20" width="100%"/>
 
----
+*A full-stack platform for booking bus tickets and managing routes, with separate experiences for passengers and transport authorities.*
 
-## 🚀 Features  
+<p>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+</p>
 
-### Driver Portal  
-- Face recognition login  
-- Automatic trip start/stop (geofencing)  
-- Live location sharing  
-
-### Conductor Portal  
-- Seat availability tracking  
-- Manual override option  
-- Real-time updates  
-
-### Passenger Portal  
-- Live bus tracking  
-- ETA prediction  
-- Seat availability display  
-- Alerts for arrival and full buses  
-
-### Government Portal  
-- Driver login logs  
-- Bus monitoring dashboard  
+</div>
 
 ---
 
-## 🤖 Automation  
-- Face-based login  
-- Geofencing-based tracking  
-- Auto seat detection  
-- Automated passenger alerts  
+### 💡 Why I Built This
+Almost everyone has used a bus booking app, so I wanted to build one end to end: two kinds of users, real data, and a backend that connects it all.
 
 ---
 
-## 🛠️ Tech Stack  
-- React.js, Tailwind CSS  
-- FastAPI (Python)  
-- MySQL, Redis  
-- OpenCV  
-- IoT Sensors  
-- Maps API  
-- SMS API  
+### 🚀 Key Features
+
+*   **🎟️ Passenger Module**: Search routes and book tickets.
+*   **🏢 Authority Module**: Manage buses, routes and bookings from one place.
+*   **🗄️ Persistent Data**: Bookings and routes are stored in MySQL.
+*   **📱 Responsive UI**: Works on desktop and mobile.
+
 
 ---
 
-## ⚙️ Installation & Setup  
+### 🛠️ Architecture
 
-### 1. Clone Repository
+1.  **Frontend (React + TypeScript)**: Booking screens and the authority dashboard.
+2.  **Backend (FastAPI)**: REST API for routes, buses and bookings.
+3.  **Database (MySQL)**: Stores users, routes, buses and bookings.
+
+---
+
+### 📦 Getting Started
+
+#### 1. Backend
 ```bash
-git clone https://github.com/ShreeshonGit/yatra-smart-route.git
-cd yatra-smart-route
-```
-
-### 2. Backend Setup (FastAPI)
-```bash
-cd backend
+cd [backend]
+python -m venv venv
+source venv/bin/activate  # venv\Scripts\activate on Windows
 pip install -r requirements.txt
+
+# Add database details to .env
+DB_HOST=localhost
+DB_USER=your_user
+DB_PASSWORD=your_password
+DB_NAME=[database_name]
+
 uvicorn main:app --reload
 ```
 
-### 3. Frontend Setup (React)
+#### 2. Frontend
 ```bash
-cd frontend
+cd [frontend]
 npm install
-npm start
+npm run dev
+```
+*Open `http://localhost:5173` (or the port shown in your terminal).*
+
+---
+
+### 📂 Project Structure
+
+```text
+├── [frontend/]     # React + TypeScript + Tailwind app
+├── [backend/]      # FastAPI server and database logic
+├── [database/]     # SQL schema (if you have one)
+└── README.md
 ```
 
-### 4. Database Setup
-- Configure MySQL database  
-- Update connection details in backend config  
-
 ---
 
-## ▶️ Run Project  
-- Backend: http://localhost:8000  
-- Frontend: http://localhost:3000  
 
----
 
-## 👨‍💻 Team  
-INNOVATRIX – SIH Project  
+<div align="center">
+  <p>Built to make bus travel booking simpler.</p>
+</div>
